@@ -84,7 +84,21 @@ The pinned development environment used by the maintainers lives in [`requiremen
 
 ## Citing
 
-If you use ToroFit in your research, please cite the repository for now; a paper is in preparation. The [`CITATION.cff`](CITATION.cff) file in this repo lets GitHub render a "Cite this repository" widget automatically.
+If you use ToroFit in your research, please cite the paper ([arXiv:2611.06990](https://arxiv.org/abs/2611.06990)):
+
+```bibtex
+@misc{bhatia2026torofitfittingwedgesums,
+      title={ToroFit: Fitting Wedge Sums of Tori to High-Dimensional Data},
+      author={Tanishq Bhatia and Jose A. Perea and Tarek M. Zikry},
+      year={2026},
+      eprint={2611.06990},
+      archivePrefix={arXiv},
+      primaryClass={stat.ML},
+      url={https://arxiv.org/abs/2611.06990},
+}
+```
+
+The [`CITATION.cff`](CITATION.cff) file in this repo lets GitHub render a "Cite this repository" widget automatically.
 
 ## AI assistance
 
